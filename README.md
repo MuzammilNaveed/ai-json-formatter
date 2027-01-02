@@ -1,4 +1,4 @@
-# AI JSON Formatter
+# AI JSON Formatter 
 
 A free tool to format, check and fix JSON: https://aijsonformatter.com
 
